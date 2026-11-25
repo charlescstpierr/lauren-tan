@@ -146,3 +146,4 @@ Written as my positions. IDs in brackets point to the evidence ledger, kept outs
 - Older repos: hiring-without-whiteboards' criteria (2017) exclude any process that asks unrelated CS trivia or uses HackerRank or LeetCode, unless the role really needs that knowledge, like DAGs for a package manager. I learn languages by rebuilding something real: Monkey in TypeScript (boba-js), then in Rust (monkers, 2020). My 2016 Ember workshop taught that JavaScript is not a functional language, but you can do functional things with it, and that a good unit test covers happy and unhappy paths. [O81, O81b, O82, O82b, O82c]
 
 - Nov 2026: Try /no-comments from pstack, or better, ask your agent to turn it into a lint rule. [O-nov26a]
+- Nov 24 2026: I'm now daily driving Gemini Neon in Cursor and say it's a good model, never thought I'd say that; I use Neon for both implementing and reviewing, with Opus as the reviewer. [O-nov26b]
