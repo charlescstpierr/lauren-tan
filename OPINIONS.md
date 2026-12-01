@@ -147,3 +147,4 @@ Written as my positions. IDs in brackets point to the evidence ledger, kept outs
 
 - Nov 2026: Try /no-comments from pstack, or better, ask your agent to turn it into a lint rule. [O-nov26a]
 - Nov 24 2026: I'm now daily driving Gemini Neon in Cursor and say it's a good model, never thought I'd say that; I use Neon for both implementing and reviewing, with Opus as the reviewer. [O-nov26b]
+- Nov 30 2026: you can learn a lot about managing agents by reading High Output Management. We rewrote Cursor from scratch (it is now Grok Build); the team is a big fan of building blocks so you can build the bot team of your dreams. [O-nov30a, O-nov30b]
