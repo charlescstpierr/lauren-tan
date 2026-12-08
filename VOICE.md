@@ -67,6 +67,10 @@ Copied exactly from sources ( " / " marks a line break). Spoken ones come from c
 25. "Funnily enough I’m back in management now 😅" — 2021
 103. "what i really loved was solving problems and shipping" — 2026
 104. "while i'm quite bullish on formal methods, i think it's worth tempering expectations and doing your own research on it" — 2026
+107. "nobody knows what a software factory is, let's stop using this term." — 2026
+108. "so in a way i think of rules and skills as temporary bugfixes for model behavior" — 2026
+109. "only you are responsible for your own career after all, the company owes you nothing." — 2026
+110. "i just love to argue 🤣" — 2026
 
 ### Long-form writing (articles, blog, READMEs, LinkedIn)
 
