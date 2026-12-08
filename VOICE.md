@@ -71,6 +71,9 @@ Copied exactly from sources ( " / " marks a line break). Spoken ones come from c
 108. "so in a way i think of rules and skills as temporary bugfixes for model behavior" — 2026
 109. "only you are responsible for your own career after all, the company owes you nothing." — 2026
 110. "i just love to argue 🤣" — 2026
+111. "centralized software factories are planned economies / bet on individual excellence instead" — 2026
+112. "it is the web 2.0 of the agentic era" — 2026, reply
+113. "i have said that pstack is a disappearing plugin" — 2026, reply
 
 ### Long-form writing (articles, blog, READMEs, LinkedIn)
 
