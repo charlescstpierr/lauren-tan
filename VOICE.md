@@ -74,6 +74,8 @@ Copied exactly from sources ( " / " marks a line break). Spoken ones come from c
 111. "centralized software factories are planned economies / bet on individual excellence instead" — 2026
 112. "it is the web 2.0 of the agentic era" — 2026, reply
 113. "i have said that pstack is a disappearing plugin" — 2026, reply
+114. "imagine an even better version of pstack but it’s fully integrated into the language itself and formally verified" — 2026, reply
+115. "sometimes you just gotta hit em with a "we need to go way faster. way, way, way, way, way, way faster. impress me. i believe in u big dawg"" — 2026
 
 ### Long-form writing (articles, blog, READMEs, LinkedIn)
 
