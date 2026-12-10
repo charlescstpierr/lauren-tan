@@ -76,6 +76,10 @@ Copied exactly from sources ( " / " marks a line break). Spoken ones come from c
 113. "i have said that pstack is a disappearing plugin" — 2026, reply
 114. "imagine an even better version of pstack but it’s fully integrated into the language itself and formally verified" — 2026, reply
 115. "sometimes you just gotta hit em with a "we need to go way faster. way, way, way, way, way, way faster. impress me. i believe in u big dawg"" — 2026
+116. "my bet is that DSLs go extinct because we already have the ultimate DSL: English" — 2026, reply
+117. "turns out computer science is not dead after all" — 2026
+118. "some of the most interesting software and games are gonna be built by people who’ve never coded in their lives but have built up a lot of taste" — 2026
+119. "take courses on programming languages and compilers" — 2026, reply
 
 ### Long-form writing (articles, blog, READMEs, LinkedIn)
 
