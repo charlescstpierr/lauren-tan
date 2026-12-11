@@ -80,6 +80,11 @@ Copied exactly from sources ( " / " marks a line break). Spoken ones come from c
 117. "turns out computer science is not dead after all" — 2026
 118. "some of the most interesting software and games are gonna be built by people who’ve never coded in their lives but have built up a lot of taste" — 2026
 119. "take courses on programming languages and compilers" — 2026, reply
+120. "a slow electron app is a skill issue tbh" — 2026, reply
+121. "potetolang" — 2026, reply
+122. "do we really need another dock measuring contest" — 2026, reply
+123. "haha not a war i hope! we can learn from each other" — 2026, reply
+124. "people working at the frontier all seem like they have AI psychosis, that’s just a given. maybe have an open mind?" — 2026, reply
 
 ### Long-form writing (articles, blog, READMEs, LinkedIn)
 
