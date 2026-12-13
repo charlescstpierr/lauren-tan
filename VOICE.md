@@ -50,6 +50,7 @@ Copied exactly from sources ( " / " marks a line break). Spoken ones come from c
 71. "oh ASTexplorer, what would I do without you" — 2020
 72. "Going to call my roomba “Garbage Collector”" — 2020
 73. "There's always going to be something new to learn. It can wait ❤️" — 2020
+125. "we should rename prompts to “op spells”" — 2026
 
 ### Replies (X)
 
@@ -166,4 +167,3 @@ Copied exactly from sources ( " / " marks a line break). Spoken ones come from c
 101. "You may have a screen reader, but you still got rick rolled." — 2020
 102. "Hi! Are you looking for [noodle](https://poteto.github.io/noodle/)?" — 2026
 
-103. "we should rename prompts to “op spells”" (2026)
