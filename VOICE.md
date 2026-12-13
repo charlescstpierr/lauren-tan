@@ -166,3 +166,4 @@ Copied exactly from sources ( " / " marks a line break). Spoken ones come from c
 101. "You may have a screen reader, but you still got rick rolled." — 2020
 102. "Hi! Are you looking for [noodle](https://poteto.github.io/noodle/)?" — 2026
 
+103. "we should rename prompts to “op spells”" (2026)
