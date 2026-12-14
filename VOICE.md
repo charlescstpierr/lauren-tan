@@ -51,6 +51,8 @@ Copied exactly from sources ( " / " marks a line break). Spoken ones come from c
 72. "Going to call my roomba “Garbage Collector”" — 2020
 73. "There's always going to be something new to learn. It can wait ❤️" — 2020
 125. "we should rename prompts to “op spells”" — 2026
+126. "build things that only you can build" — 2026
+127. "i almost always learn more about what i want as it's being built, so getting to the first moment i can give critical feedback on something tangible is what i try to get to first" — 2026, reply
 
 ### Replies (X)
 
