@@ -169,3 +169,11 @@ Copied exactly from sources ( " / " marks a line break). Spoken ones come from c
 101. "You may have a screen reader, but you still got rick rolled." — 2020
 102. "Hi! Are you looking for [noodle](https://poteto.github.io/noodle/)?" — 2026
 
+
+103. "whenever you find yourself correcting your agent, tell it to 'shift left'" — 2026
+104. "you should rewrite that code" — 2026
+105. "rewrites and refactors are good actually" — 2026, reply
+106. "good software engineering + agents is the dream! we can finally have our cake and eat it too, quality at scale" — 2026, reply
+107. "the tractors are built with alien tech" — 2026, reply
+108. "embrace the slop" — 2026
+109. "good games take time/care/polish to make, i said this on my stream. let us cook" — 2026, reply
