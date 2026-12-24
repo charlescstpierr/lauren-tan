@@ -53,6 +53,9 @@ Copied exactly from sources ( " / " marks a line break). Spoken ones come from c
 125. "we should rename prompts to “op spells”" — 2026
 126. "build things that only you can build" — 2026
 127. "i almost always learn more about what i want as it's being built, so getting to the first moment i can give critical feedback on something tangible is what i try to get to first" — 2026, reply
+128. "whenever you find yourself correcting your agent, tell it to 'shift left'" — 2026
+129. "you should rewrite that code" — 2026
+130. "embrace the slop" — 2026
 
 ### Replies (X)
 
@@ -88,6 +91,10 @@ Copied exactly from sources ( " / " marks a line break). Spoken ones come from c
 122. "do we really need another dock measuring contest" — 2026, reply
 123. "haha not a war i hope! we can learn from each other" — 2026, reply
 124. "people working at the frontier all seem like they have AI psychosis, that’s just a given. maybe have an open mind?" — 2026, reply
+131. "rewrites and refactors are good actually" — 2026, reply
+132. "good software engineering + agents is the dream! we can finally have our cake and eat it too, quality at scale" — 2026, reply
+133. "the tractors are built with alien tech" — 2026, reply
+134. "good games take time/care/polish to make, i said this on my stream. let us cook" — 2026, reply
 
 ### Long-form writing (articles, blog, READMEs, LinkedIn)
 
@@ -168,12 +175,3 @@ Copied exactly from sources ( " / " marks a line break). Spoken ones come from c
 100. "My goal is to get to parity with `Monkey` and then add some other cool stuff I haven't thought of yet." — 2019
 101. "You may have a screen reader, but you still got rick rolled." — 2020
 102. "Hi! Are you looking for [noodle](https://poteto.github.io/noodle/)?" — 2026
-
-
-103. "whenever you find yourself correcting your agent, tell it to 'shift left'" — 2026
-104. "you should rewrite that code" — 2026
-105. "rewrites and refactors are good actually" — 2026, reply
-106. "good software engineering + agents is the dream! we can finally have our cake and eat it too, quality at scale" — 2026, reply
-107. "the tractors are built with alien tech" — 2026, reply
-108. "embrace the slop" — 2026
-109. "good games take time/care/polish to make, i said this on my stream. let us cook" — 2026, reply
