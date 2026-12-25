@@ -56,7 +56,7 @@ Copied exactly from sources ( " / " marks a line break). Spoken ones come from c
 128. "whenever you find yourself correcting your agent, tell it to 'shift left'" — 2026
 129. "you should rewrite that code" — 2026
 130. "embrace the slop" — 2026
-134. "sometimes you need to build the same thing a hundred times before you really figure out what the core of it is" — 2026
+135. "sometimes you need to build the same thing a hundred times before you really figure out what the core of it is" — 2026
 
 ### Replies (X)
 
