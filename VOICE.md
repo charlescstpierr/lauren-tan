@@ -58,6 +58,7 @@ Copied exactly from sources ( " / " marks a line break). Spoken ones come from c
 130. "embrace the slop" — 2026
 135. "sometimes you need to build the same thing a hundred times before you really figure out what the core of it is" — 2026
 136. "nothing like a good cup of coffee in the morning" / "(i don't drink coffee)" — 2026
+137. "this is what a lot of people miss about the number of PRs meme. accelerating your team's velocity without compromise to quality is what decides the race in the long run" — 2026
 
 ### Replies (X)
 
@@ -97,6 +98,7 @@ Copied exactly from sources ( " / " marks a line break). Spoken ones come from c
 132. "good software engineering + agents is the dream! we can finally have our cake and eat it too, quality at scale" — 2026, reply
 133. "the tractors are built with alien tech" — 2026, reply
 134. "good games take time/care/polish to make, i said this on my stream. let us cook" — 2026, reply
+138. "X is a better slack" — 2026, reply
 
 ### Long-form writing (articles, blog, READMEs, LinkedIn)
 

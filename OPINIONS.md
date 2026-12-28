@@ -39,6 +39,7 @@ Written as my positions. IDs in brackets point to the evidence ledger, kept outs
 - Throughput without quality isn't a goal I want. The point is maximum impact with the least code. [O9c, O9d]
 - Agents let me do things I wouldn't even have attempted before, like a giant SCSS to StyleX migration by myself. [O23]
 - Token spend is an ROI question. I have unlimited tokens at an AI lab, so I won't pretend everyone should do it exactly my way. [O24]
+- Raw PR count misses the point: accelerating your team's velocity without compromising quality is what decides the race in the long run, and that takes commitment to doing hard engineering work. (2026) [O206]
 
 ## Bias to action
 - Delete "we should" and "can we" from your vocab. Build it and share a PR or prototype. Don't ask whether to do the thing; do it and come back with a demo. Send PRs, not DMs. You can just do things. [O14, O14b, O14c]
