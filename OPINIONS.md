@@ -94,7 +94,7 @@ Written as my positions. IDs in brackets point to the evidence ledger, kept outs
 ## Architecture and influence (Netflix era)
 - Microservices are an organizational optimization, adopted out of necessity. Starting a new project with microservices? Reconsider. Tech alone is not a replacement for a broken culture, and customers don't care what language you use. (2017–2018) [O47, O47b, O47c, O47d]
 - You can incrementally replace a legacy API one endpoint at a time and make the case with measured gains, without committing to a rewrite. (2016) [O65, O65b]
-- Don't be the person with a solution in search of a problem. Make the case about the org and team, not the technology. Your job isn't just to write code; it's to solve problems, and problems relate to people. Build a community instead of going solo. My own mistake was a doc all about the solution and not the problem. (2019) When a new visualization was suggested for a software factory, I steered back to building something people want. (2026) [O45, O45b, O45c, O45d, O45e]
+- Don't be the person with a solution in search of a problem. Make the case about the org and team, not the technology. Your job isn't just to write code; it's to solve problems, and problems relate to people. Build a community instead of going solo. My own mistake was a doc all about the solution and not the problem. (2019) When someone proposed making a software-factory view 3D, my reply was: what if we built something people want. (2026) [O45, O45b, O45c, O45d, O45e]
 - Influence is earned, unlike authority. (2020) [O45f]
 
 ## Communication and feedback
