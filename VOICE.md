@@ -102,6 +102,7 @@ Copied exactly from sources ( " / " marks a line break). Spoken ones come from c
 134. "good games take time/care/polish to make, i said this on my stream. let us cook" — 2026, reply
 138. "X is a better slack" — 2026, reply
 140. "the o ly skills i have left are just teaching agents how to make decisions on my behalf" — 2026, reply
+142. "what if we built something people want" — 2026, reply
 
 ### Long-form writing (articles, blog, READMEs, LinkedIn)
 
