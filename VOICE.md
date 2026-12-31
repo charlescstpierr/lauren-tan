@@ -103,6 +103,9 @@ Copied exactly from sources ( " / " marks a line break). Spoken ones come from c
 138. "X is a better slack" — 2026, reply
 140. "the o ly skills i have left are just teaching agents how to make decisions on my behalf" — 2026, reply
 142. "what if we built something people want" — 2026, reply
+143. "i just open files at random in PRs or on main and spot check them for slop." — 2026, reply
+144. "do you have high conviction in your recommendations? would you be willing to risk your life for these decisions?" — 2026
+145. "unironically used Navier-Stokes in a prompt today" — 2026
 
 ### Long-form writing (articles, blog, READMEs, LinkedIn)
 
