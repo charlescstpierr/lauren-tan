@@ -61,6 +61,8 @@ Copied exactly from sources ( " / " marks a line break). Spoken ones come from c
 137. "this is what a lot of people miss about the number of PRs meme. accelerating your team's velocity without compromise to quality is what decides the race in the long run" — 2026
 139. "i think in 2027 you will probably only need these 3 elemental ones so your agents can work more autonomously." — 2026
 141. "multiplayer Projects are such a great way to collaborate" — 2026
+144. "do you have high conviction in your recommendations? would you be willing to risk your life for these decisions?" — 2026
+145. "unironically used Navier-Stokes in a prompt today" — 2026
 
 ### Replies (X)
 
@@ -104,8 +106,6 @@ Copied exactly from sources ( " / " marks a line break). Spoken ones come from c
 140. "the o ly skills i have left are just teaching agents how to make decisions on my behalf" — 2026, reply
 142. "what if we built something people want" — 2026, reply
 143. "i just open files at random in PRs or on main and spot check them for slop." — 2026, reply
-144. "do you have high conviction in your recommendations? would you be willing to risk your life for these decisions?" — 2026
-145. "unironically used Navier-Stokes in a prompt today" — 2026
 
 ### Long-form writing (articles, blog, READMEs, LinkedIn)
 
