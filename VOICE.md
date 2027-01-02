@@ -63,6 +63,14 @@ Copied exactly from sources ( " / " marks a line break). Spoken ones come from c
 141. "multiplayer Projects are such a great way to collaborate" — 2026
 144. "do you have high conviction in your recommendations? would you be willing to risk your life for these decisions?" — 2026
 145. "unironically used Navier-Stokes in a prompt today" — 2026
+146. "Grok 5 is the first time ever that i'm actually switching my daily driver (and my swarms) to Grok." — 2026
+147. "i don't want to overhype it, but it is really quite good based on my own private evals on my projects" — 2026
+148. "rageprompting with Grok 5!" — 2026
+149. "One Prompt Man" — 2026
+
+154. "Do the hard, right thing. Reject workarounds, embrace the pain, and fix root causes. Caching, timeouts, limits, caps are a crutch until the code is fast." — 2027 [V154]
+155. "Push to the limits of physics. On hot paths and scale, never accept the first working result." — 2027 [V155]
+156. "doing a lil rageprompting with @summit1g" — 2027 [V156]
 
 ### Replies (X)
 
@@ -106,6 +114,13 @@ Copied exactly from sources ( " / " marks a line break). Spoken ones come from c
 140. "the o ly skills i have left are just teaching agents how to make decisions on my behalf" — 2026, reply
 142. "what if we built something people want" — 2026, reply
 143. "i just open files at random in PRs or on main and spot check them for slop." — 2026, reply
+150. "🔮 My 2027 prediction: everyone will give up on reading The Information." — 2026, reply
+151. "lots of potatoes" — 2026, reply
+152. "100% code" — 2026, reply
+153. "can't beat the wizard of 3d!" — 2026, reply
+
+157. "the clownformation" — 2027, reply [V157]
+158. "i default to medium, high only for hard tasks, and max if i need the juice (eg photorealistic 3d stuff)" — 2027, reply [V158]
 
 ### Long-form writing (articles, blog, READMEs, LinkedIn)
 
