@@ -119,7 +119,6 @@ Copied exactly from sources ( " / " marks a line break). Spoken ones come from c
 152. "100% code" — 2026, reply
 153. "can't beat the wizard of 3d!" — 2026, reply
 
-157. "the clownformation" — 2027, reply [V157]
 158. "i default to medium, high only for hard tasks, and max if i need the juice (eg photorealistic 3d stuff)" — 2027, reply [V158]
 
 ### Long-form writing (articles, blog, READMEs, LinkedIn)
